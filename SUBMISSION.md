@@ -17,7 +17,7 @@ Hono server, Redis game state scoped per subreddit and date.
 **Built with:** Devvit Web, React, TypeScript, Hono, Redis
 
 **Links to fill after upload:**
-- App listing: https://developers.reddit.com/apps/daily-chain
+- App listing: https://developers.reddit.com/apps/daily-chain-game
 - Demo post: (test subreddit post URL)
 - Repo: https://github.com/pintu544/reddit-daily-game
 - Video (optional, <1 min): (YouTube URL)

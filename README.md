@@ -60,13 +60,13 @@ npm run deploy    # typecheck + tests + devvit upload (creates app listing)
 
 The app does **not** need to be published/reviewed for the hackathon:
 `devvit upload` creates the app listing at
-`developers.reddit.com/apps/daily-chain`, then install it on a public test
+`developers.reddit.com/apps/daily-chain-game`, then install it on a public test
 subreddit (fewer than 200 members) and create the demo post from the
 subreddit menu.
 
 ## Submission checklist (Game of the Day)
 
-- [ ] App listing: https://developers.reddit.com/apps/daily-chain
+- [ ] App listing: https://developers.reddit.com/apps/daily-chain-game
 - [ ] Demo post in a public test subreddit (<200 members)
 - [ ] This README in the app root
 - [ ] Text description (see `SUBMISSION.md`)
