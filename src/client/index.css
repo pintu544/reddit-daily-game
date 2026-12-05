@@ -1,0 +1,29 @@
+:root { color-scheme: light dark; font-family: ui-rounded, system-ui, sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff7ed; color: #1c1917; }
+@media (prefers-color-scheme: dark) { body { background: #181210; color: #faf5f0; } }
+.wrap { max-width: 640px; margin: 0 auto; padding: 20px 18px 28px; display: flex; flex-direction: column; gap: 16px; min-height: 100%; }
+.splash { justify-content: center; text-align: left; }
+.kicker { text-transform: uppercase; letter-spacing: .12em; font-size: 12px; font-weight: 700; color: #d93900; margin: 0; }
+h1 { font-size: clamp(28px, 7vw, 42px); line-height: 1.05; margin: 6px 0; }
+h2 { font-size: 16px; margin: 0 0 8px; }
+.muted { opacity: .72; } .small { font-size: 13px; }
+.goal-row { display: flex; justify-content: space-between; font-size: 13px; font-weight: 600; margin-bottom: 6px; }
+.bar { height: 10px; border-radius: 99px; background: rgba(120,90,60,.22); overflow: hidden; }
+.bar > div { height: 100%; background: #d93900; border-radius: 99px; transition: width .4s ease; }
+.chain { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.chip { display: inline-flex; flex-direction: column; padding: 7px 12px; border-radius: 99px; background: #fff; border: 1.5px solid #e7ddd2; font-weight: 700; }
+@media (prefers-color-scheme: dark) { .chip { background: #261d18; border-color: #45362c; } }
+.chip small { font-size: 10px; font-weight: 500; opacity: .6; }
+.chip.seed { background: #d93900; color: #fff; border-color: #d93900; }
+.chip.next { border-style: dashed; color: #d93900; }
+.play label { font-weight: 700; display: block; margin-bottom: 8px; }
+.row { display: flex; gap: 8px; }
+input { flex: 1; min-width: 0; padding: 13px 14px; font-size: 17px; border-radius: 14px; border: 1.5px solid #d8c9b8; background: transparent; color: inherit; }
+button { padding: 13px 18px; border: 0; border-radius: 14px; background: #d93900; color: #fff; font-weight: 800; font-size: 15px; cursor: pointer; }
+button:disabled { opacity: .45; cursor: default; }
+.cta { align-self: flex-start; padding: 15px 22px; font-size: 16px; }
+.error { color: #c81e1e; font-weight: 600; }
+.board ol { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 5px; }
+.board li span { margin-right: 8px; }
+:focus-visible { outline: 3px solid #ff8a50; outline-offset: 2px; }
